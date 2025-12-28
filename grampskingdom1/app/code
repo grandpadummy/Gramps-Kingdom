@@ -1,0 +1,14 @@
+<video
+                    src="campfirelogo.mp4"
+                    autoPlay
+                    muted
+                    loop
+                    playsInline
+                    style={{ width: '40', height: '40' }}
+                >
+                    Your browser does not support the video tag.
+                </video>
+
+                import { easeInOut } from "motion"
+import { motion }  from "motion/react"
+import React from 'react'
