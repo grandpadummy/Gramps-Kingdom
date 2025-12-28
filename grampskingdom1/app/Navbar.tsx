@@ -4,7 +4,7 @@ import Image from "next/image"
 
 const Navbar = () => {
   return (
-    <nav className='fixed top-0 w-full flex 
+    <nav className=' top-0 w-full flex 
     items-end justify-between border-b 
     border-gray-700 bg-black py-1.5   ' >
         <Link href="/" className=' transition duration-100 

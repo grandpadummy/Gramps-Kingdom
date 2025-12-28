@@ -31,8 +31,8 @@ const StaggeredTextReveal = () => {
          <motion.img
          className=" rounded-full translate-y-4 -translate-x-8 "
         src ={'fullmoon.jpg'}
-        initial={{opacity:0, scale:1, y:0 }}
-        animate={{opacity:[0.1,0.3,0.5,1,0.5,0.3,0.1,0,0.3,0.5,0.7,1,0.5,0.3,0], rotate:[5000, 360],scale: [0.5,0.7,0.7,0.5],y:[-25,-30,-30,-30,-40], x:-20,z:-10}}
+        initial={{opacity:0, scale:.5, y:0 }}
+        animate={{opacity:[0.1,0.3,0.5,1,0.5,0.3,0.1,0,0.3,0.5,0.7,1,0.5,0.3,0], rotate:[5000, 360],scale: [0.35,0.45,0.45,0.45,.35,0],y:[-45,-60,-60,-60,-70], x:-20,z:-10}}
         transition={{duration:20, }} 
         />
 

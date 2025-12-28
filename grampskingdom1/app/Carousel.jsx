@@ -26,7 +26,7 @@ const Carousel = () => {
   return (
     <>
     <div className=' container mx-auto'>
-      <div className='flex -translate-y-5'>
+      <div className='flex -translate-y-5 mt-10'>
         <motion.div className=' flex shrink-0 '
         initial={{ x:0, }}
         animate={{ x:"-100%" }}
@@ -51,14 +51,14 @@ const Carousel = () => {
     </div>
 
     <div className=' container mx-auto'>
-      <div className='flex -translate-y-130'>
+      <div className='flex -translate-y-130 mt-20'>
         <motion.div className=' flex shrink-0 '
         initial={{ x:"-100%", }}
         animate={{ x:0 }}
         transition={{ duration:50, repeat:Infinity, ease:"linear" }}
         >
             {Marquee2.map((image, index)=>{
-                return <img className=' h-50 w-80 pr-12  ' src={image} key={index} />
+                return <img className=' h-50 w-80 pr-12 ' src={image} key={index} />
             })}
         </motion.div>
         <motion.div className=' flex shrink-0 '
@@ -76,7 +76,7 @@ const Carousel = () => {
     </div>
 
     <div className=' container mx-auto'>
-      <div className='flex -translate-y-255'>
+      <div className='flex -translate-y-255 mt-20'>
         <motion.div className=' flex shrink-0 '
         initial={{ x:0, }}
         animate={{ x:"-100%" }}

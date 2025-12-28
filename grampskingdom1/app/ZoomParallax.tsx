@@ -45,7 +45,7 @@ const scale4 = useTransform(scrollYProgress, [0,1], [0,4])
                         <motion.h1
                             className='z-10 left-4 text-yellow-300 text-3xl translate-x-[0.0001vw] '
                             initial={{y:0  }}
-                            animate={{ y:-280 }}
+                            animate={{ y:-315, x:0 }}
                             transition={{ duration: 20, ease: "easeInOut" }}
                             >
                               <div>
