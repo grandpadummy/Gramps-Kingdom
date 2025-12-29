@@ -3,11 +3,12 @@ import { easeInOut } from "motion"
 import { motion }  from "motion/react"
 import React from 'react'
 import Navbar from "../Navbar"
+import Sidebar1 from "../components/Sidebar1"
 
 const page = () => {
   return (
     <>
-    <Navbar />
+    <Sidebar1 />
     <div className=' text-amber-300 text-3xl translate-y-25 translate-x-140
       hover:text-white transition-colors  '>
       Contact

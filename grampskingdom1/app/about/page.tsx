@@ -4,12 +4,12 @@ import { motion }  from "motion/react"
 import React from 'react'
 import Link from "next/link"
 import Image from "next/image"
-import Navbar from "../Navbar"
+import Sidebar1 from '../components/Sidebar1'
 
 const page = () => {
   return (
     <>
-    <Navbar />
+    <Sidebar1 />
     <div className=" translate-y-20 ">
       <div className=" text-amber-300 text-3xl translate-x-100">
           Grandpa Kingdom welcomes you.

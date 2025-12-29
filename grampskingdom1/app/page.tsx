@@ -8,6 +8,7 @@ import Campfire from "./components/Campfire"
 import Navbar from "./Navbar"
 import UseAnimate from "./components/UseAnimate"
 import AuroraEffect from "./components/AuroraEffect"
+import Sidebar1 from "./components/Sidebar1"
 
 
 
@@ -23,10 +24,9 @@ const Home = () => {
   
    
   return (
-    <>
-        <Navbar />
-
-          
+    <>  
+        <Sidebar1 />
+    
           <div
           className=" flex items-center justify-center   "
           
@@ -34,7 +34,7 @@ const Home = () => {
 
           <motion.div
           className=" flex items-center justify-center "
-          initial={{ x:-200, y:-20 }}
+          initial={{ x:-200, y:-60 }}
           animate={{ x:[500,260,]}}
           transition={{ duration: 3, ease: "easeInOut" }}
           >

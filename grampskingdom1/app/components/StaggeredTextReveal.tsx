@@ -32,10 +32,10 @@ const StaggeredTextReveal = () => {
          className=" rounded-full translate-y-4 -translate-x-8 "
         src ={'fullmoon.jpg'}
         initial={{opacity:0, scale:.5, y:0 }}
-        animate={{opacity:[0.1,0.3,0.5,1,0.5,0.3,0.1,0,0.3,0.5,0.7,1,0.5,0.3,0], rotate:[5000, 360],scale: [0.35,0.45,0.45,0.45,.35,0],y:[-45,-60,-60,-60,-70], x:-20,z:-10}}
+        animate={{opacity:[0.1,0.3,0.5,1,0.5,0.3,0.1,0,0.3,0.5,0.7,1,0.5,0.3,0], rotate:[5000, 360],scale: [0.35,0.45,0.45,0.45,.35,0], y:[-20,-20,-20,-25], x:-20,z:-10}}
         transition={{duration:20, }} 
         />
-
+,
            
     </>
   )
