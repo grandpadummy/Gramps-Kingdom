@@ -1,10 +1,18 @@
 import React from 'react'
 import Navbar1 from '../Navbar1/page'
 
+
+
+
+
+
+
 const page = () => {
   return (
     <>
-      <Navbar1 />
+
+     <Navbar1 />
+
       <h1 className=' text-amber-300 translate-y-20 
       translate-x-110 text-3xl '>
         Atwood Outdoors 1974

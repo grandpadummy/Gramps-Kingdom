@@ -6,6 +6,8 @@ import Slider1 from "../Slider1"
 
 
 
+
+
 const page = () => {
   return (
     <>

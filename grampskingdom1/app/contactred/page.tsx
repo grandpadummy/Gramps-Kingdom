@@ -4,11 +4,13 @@ import * as motion   from "motion/react-client"
 import React from 'react'
 import Navbar1 from '../Navbar1/page'
 
+
 const page = () => {
   return (
     <>
+
     <Navbar1 />
-      <h1 className='translate-y-20 translate-x-140 text-amber-300 text-3xl'>Contact</h1>
+      <h1 className='translate-y-10 translate-x-140 text-amber-300 text-3xl'>Contact</h1>
       <h1 className='translate-y-20 translate-x-140 text-amber-300 text-3xl'>
 
       </h1>

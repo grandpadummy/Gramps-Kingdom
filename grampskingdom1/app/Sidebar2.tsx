@@ -36,7 +36,7 @@ const itemVariants = {
   closed: { opacity: 0, y: -20, scale: 0.95 },
 };
 
-const Sidebar = () => {
+const Sidebar2 = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
@@ -66,34 +66,29 @@ const Sidebar = () => {
           >
             <IoMdArrowBack className="h-6 w-6" />
           </button>
+          <Link href="/" className=' transition duration-100 
+              hover:scale-110  '>
+          <h4 className=" text-amber-300 text-xl -translate-y-2 ">Grandpas Kingdom</h4>
+            </Link>
           <ul className="mt-8 space-y-4">
+            
             <li>
               <Link href="/home" className='text-amber-300 
                 hover:text-white transition-colors'>Home</Link>
             </li>
             <li>
-              <Link href="/skills" className='text-amber-300 
+              <Link href="/contactred" className='text-amber-300 
                 hover:text-white transition-colors'>Contact</Link>
             </li>
             <li>
-              <Link href="/inyourbag" className='text-amber-300 
+              <Link href="/products" className='text-amber-300 
                 hover:text-white transition-colors'>Products</Link>
             </li>
             <li>
-              <Link href="/coolstuff" className='text-amber-300 
+              <Link href="/about3" className='text-amber-300 
                 hover:text-white transition-colors'>About</Link>
             </li>
-            <li>
-              <Link href="/references" className='text-amber-300 
-                hover:text-white transition-colors'>Atwoods</Link>
-            </li>
-            <li>
-              <Link href="/about3" className=' text-amber-300 
-                hover:text-white transition-colors  ' >About</Link>
-            </li>
-            <li>
-              <Link href="/contactred" className=' text-amber-300 hover:text-white transition-colors  ' >Contact</Link>
-            </li>
+            
           </ul>
         </div>
       </motion.div>
@@ -113,7 +108,7 @@ const Sidebar = () => {
   );
 };
 
-export default Sidebar;
+export default Sidebar2;
 
 
 
